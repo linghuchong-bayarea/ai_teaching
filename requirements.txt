@@ -1,0 +1,9 @@
+torch>=2.4
+transformers>=4.51
+pillow
+numpy
+opencv-python-headless
+fastapi
+uvicorn[standard]
+python-multipart
+websockets
